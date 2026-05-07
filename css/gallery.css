@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    max-width: 1000px;   /* increase container size */
+    margin: auto;
+
+    justify-items: center;
+    align-items: center;
+
+    padding-top: 5%;
+}
+
+.grid-container img {
+    width: 100%;     /* fill each grid column */
+    height: 250px;   /* make images taller */
+    object-fit: cover;
+    border-radius: 12px;
+}
+.mygallery {
+    text-align: center;
+    padding-top: 5%;
+    
+}

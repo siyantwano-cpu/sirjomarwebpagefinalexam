@@ -1,0 +1,9 @@
+.rant {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0px 0px 10px rgba(161, 132, 132, 0.2);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 45px;
+}

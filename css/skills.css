@@ -1,0 +1,46 @@
+.skills-container{
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.skills-container h1{
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.skill{
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    background-color: rgb(236, 236, 235);
+}
+
+.skill h2{
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.skill p{
+    color: #555;
+    font-size: 16px;
+    line-height: 1.5;
+}
+.education {
+    background-color: rgb(59, 126, 103);
+}
+.onlinegames {
+    background-color: rgb(124, 104, 79);
+}
+.athleticsm {
+    background-color: rgb(99, 197, 201);
+}
+.fitness {
+    background-color: rgb(133, 63, 63);
+}
+.myskill {
+    text-align: center;
+}
